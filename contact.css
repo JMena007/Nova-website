@@ -344,10 +344,12 @@ linear-gradient(135deg, #4da3ff, #7cc0ff);
    MEDIA QUERIES
 ===================== */
 
+
+
 /* =====================
    DESKTOP OPTIMIZADO
 ===================== */
-@media (max-width: 768px) {
+@media (max-width: 768pqx) {
 
   /* Contenedor principal más amplio */
   .contact-form {
