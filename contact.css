@@ -347,7 +347,7 @@ linear-gradient(135deg, #4da3ff, #7cc0ff);
 /* =====================
    DESKTOP OPTIMIZADO
 ===================== */
-@media (min-width: 768px) {
+@media (max-width: 768px) {
 
   /* Contenedor principal más amplio */
   .contact-form {
@@ -363,11 +363,7 @@ linear-gradient(135deg, #4da3ff, #7cc0ff);
     width: 95%; /* ancho del inpur*/
   }
 
-  .menu-btn{
-  
-   display: none;
-
-}
+ 
     /* =====================
    COMENTARIOS
 ===================== */
