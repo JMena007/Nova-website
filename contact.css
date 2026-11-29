@@ -363,6 +363,11 @@ linear-gradient(135deg, #4da3ff, #7cc0ff);
     width: 95%; /* ancho del inpur*/
   }
 
+  .menu-btn{
+  
+   display: none;
+
+}
     /* =====================
    COMENTARIOS
 ===================== */
