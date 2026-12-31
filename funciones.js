@@ -1,8 +1,8 @@
 /* ==========================
    ALERTAS BÁSICAS
 ========================== */
-function messageFacebook() {
-  alert("Confirma para dirigirte al perfil de JMenadev...");
+function messageLinkedIn() {
+  alert("Confirma para dirigirte al perfil de LinkedIn 😎");
 }
 
 function alertllamar() {
@@ -10,7 +10,7 @@ function alertllamar() {
 }
 
 /* ==========================
-   HEADER DINÁMICO AL SCROLL
+   HEADER DINÁMIC AL SCROLL
 ========================== */
 window.addEventListener("scroll", () => {
   const header = document.getElementById("header");
