@@ -286,7 +286,7 @@ textarea {
    CONTACTO DIRECTO
 ===================== */
 .llamar-link,
-.facebook-link,
+.LinkedIn-link,
 .whats-link,
 .github-link {
   display: inline-flex;          /* mejor alineación del texto */
@@ -306,7 +306,7 @@ linear-gradient(135deg, #4da3ff, #7cc0ff);
 }
 
 .llamar-link:hover,
-.facebook-link:hover,
+.LinkedIn-link:hover,
 .whats-link:hover,
 .github-link:hover{
 
@@ -317,7 +317,7 @@ linear-gradient(135deg, #4da3ff, #7cc0ff);
 
 /* Colores individuales */
 .llamar-link { background-color: green; }
-.facebook-link { background-color: #4267B2; }
+.LinkedIn-link { background-color: #4267B2; }
 .whats-link { background-color: #25D366; }
 .github-link { background-color: black; }
 
