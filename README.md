@@ -1,7 +1,7 @@
 CurriculumJM — Portfolio Web de Josué Mena
 
-Este es un proyecto personal donde presento mi Curriculum Vitae en formato web. Incluye mis atributos personales, experiencia laboral, preparación académica y un formulario de contacto básico.
-El objetivo es demostrar mis habilidades en HTML, CSS y JavaScript, además de tener buenas prácticas Semánticas en el desarrollo web.
+Este es un proyecto personal donde presento mi Curriculum Vitae en formato web. Incluye mis atributos personales, experiencia laboral, preparación académica y un formulario de contacto.
+El objetivo es demostrar mis habilidades en HTML, CSS y JavaScript, demostrando las buenas prácticas Semánticas en el desarrollo web.
 
 
 
@@ -86,4 +86,4 @@ https://jmena007.github.io/Nova-website/#experiencia
 
 Josué Mena
 Estudiante de Ingeniería en Ciencias de la Computación UNAN Managua 🧑🏻‍💻
-Desarrollador FullStack JavaScript 🟨, APIs y arquitectura de software.
+Desarrollador FullStack JavaScript 🟨.
